@@ -8,7 +8,7 @@ A simple Java console application that performs CRUD operations on a MySQL datab
 - Console-based menu-driven UI
 
 ## Requirements
-- Java 21+
+- Java 21
 - MySQL database with `student_db` schema and `students` table
 - MySQL Connector/J library
 
