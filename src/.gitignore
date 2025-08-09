@@ -1,0 +1,11 @@
+# Ignore build output folders
+/out/
+/target/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Logs and temp files
+*.log
+*.tmp
